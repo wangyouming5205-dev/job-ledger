@@ -1,0 +1,22 @@
+# Personal records, credentials, exports and browser/runtime files
+.local/
+data/
+exports/
+.runtime/
+node_modules/
+dist/
+release/
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.crx
+qa/latest-browser.json
+.DS_Store
+Thumbs.db

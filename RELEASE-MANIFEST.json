@@ -1,0 +1,150 @@
+{
+  "name": "job-ledger",
+  "version": "0.2.0",
+  "packageType": "github-source",
+  "personalDataIncluded": false,
+  "requiresLocalServer": true,
+  "license": "UNLICENSED",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "77fed5c3e1c94caf9332811e529410c52afa632bde4435e040b735419f99fca9"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "2d84713458ab51ecb0d1d41dc6116e08ea70864afbbc60403f4083fdffdfe02a"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a8626f88c31111437f6e5e4bd44c1d5dfb96ec6dc38cfed403ccd9ef39aa594e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "7d619bb44cbf712fb900712ce8d3181f97e95a64971dc60b3b1d65fcf3f1fd2a"
+    },
+    {
+      "path": "GITHUB_UPLOAD.md",
+      "sha256": "183606d17636b0d112d4fb7468584c010f727653d425a87b78bfae8111f103d4"
+    },
+    {
+      "path": "PRIVACY.md",
+      "sha256": "63024baee6614118de0eb17fc80a1e1b757c9a56c66ad4953805accd97fd955b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "02d33b0026dcb7ba07a6a55dc3f899d673971bb32b1cefc6bad60958e94816ac"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "3a2d2ebc002405b78b540a3bc909be3264a646a67f3debac4b179384a649edf2"
+    },
+    {
+      "path": "documentation/architecture.md",
+      "sha256": "4893891009b3e781e72aa977f835d863fa24c8061f5d5db7417c5ffd47ec1019"
+    },
+    {
+      "path": "documentation/automation.md",
+      "sha256": "e81376b0ecc85ac27b63ddb4063189855d7c057fc487d727044e6df71e2b6991"
+    },
+    {
+      "path": "documentation/flows.md",
+      "sha256": "6bce8d818221bc57216bd91fea06534079a5d94c74458bf1aab8ac1a99fc7b1b"
+    },
+    {
+      "path": "documentation/permissions.md",
+      "sha256": "3b2f29b2ffdf2c801d39710aa3ceae443c045ef25c8ecda9948946ed0a35e16f"
+    },
+    {
+      "path": "documentation/tests.md",
+      "sha256": "da64a0dba6eacdfad1e4a8857baa1c800fd021f082d18a36134ab6ad19763712"
+    },
+    {
+      "path": "documentation/variables.md",
+      "sha256": "1524697b338fd1fb7d04c9c73ba0c51b6abeeceffa81dc7f511f6ba41336778e"
+    },
+    {
+      "path": "extension/background.js",
+      "sha256": "f9eff273ffc50e5bc7a558446df58654bfecd22b78265ed42b3721087f5e0ebd"
+    },
+    {
+      "path": "extension/content.js",
+      "sha256": "1ada493af37df03d8e283eb159a66906c99bd69eff3ceec00f44b970f9379a1d"
+    },
+    {
+      "path": "extension/manifest.json",
+      "sha256": "ae727f6a2dd8be4f63f9bf9403ca0e0a2c8ed8a9a71dcc11affc9fddabf4eaa1"
+    },
+    {
+      "path": "extension/observer.js",
+      "sha256": "55844f7e35213b89521f72c84fae88cf1bf685d087c408dd299fad1467dafacf"
+    },
+    {
+      "path": "extension/popup.css",
+      "sha256": "002d256dc3a451c7f871ab8a28cbd4cc7e0cd3d954be3b400cc219751e01d0b9"
+    },
+    {
+      "path": "extension/popup.html",
+      "sha256": "c7d7cf777e88744d9d47517f2b00fb7db33bfede0e24fbfae1e54db95f3e46f5"
+    },
+    {
+      "path": "extension/popup.js",
+      "sha256": "805660bf5fb8e62c42f39e452184ae82f36729de29d0b6f72936cac0b2841290"
+    },
+    {
+      "path": "lib/store.mjs",
+      "sha256": "887020faed565a7e48525b6f33f1a3879d6b89c38f4ab8752baea514f6b0c04a"
+    },
+    {
+      "path": "package.json",
+      "sha256": "d74b285e5e544d20a424bb49e07a68e70d6a731a762640173b57110680be09aa"
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "2f599c44edba2934ac810a642569738edaf50fe2250007c2d6bf3171b44cf76c"
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "787b805d97468635c30c81ce1ca91a34fc7be48546f8a24d7a55419cb90daf53"
+    },
+    {
+      "path": "public/style.css",
+      "sha256": "6df0742b60d3c8dc5f9cea3d8ba93dae2fcade3205f3180d6139af877f1052aa"
+    },
+    {
+      "path": "qa/cdp.mjs",
+      "sha256": "12d567a9e4d5eab09c3aaeaccf7601e9bb5274b24ba9ebe103fc663ad23d334b"
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "c42d42c7a4a25e1ee465e58802550534c8c2f0234fa86ef3df4fab618563a9fd"
+    },
+    {
+      "path": "start.ps1",
+      "sha256": "34bd490a6c19d54edd27d2e39b73c1523c59942b80b21d2f852b9131774ec5da"
+    },
+    {
+      "path": "stop.ps1",
+      "sha256": "c26f9bb337a302be08f73fbceb772223d58bdd068d5f02af8459488e3b2e5935"
+    },
+    {
+      "path": "tests/browser-smoke.mjs",
+      "sha256": "1ae82f53f156334cf3c6e57eb23fb7cd27087b03920748e183d5ba5f3afd0e05"
+    },
+    {
+      "path": "tests/records.test.mjs",
+      "sha256": "9fc42fa69684c006fa27556de10e3bcdf2a1eaa54743ad944074401dc0c258eb"
+    },
+    {
+      "path": "verify.ps1",
+      "sha256": "2ffbb773a1bee1cf537738a865be1d0b83c5e7d44fb5c2f338d279ea55021d08"
+    },
+    {
+      "path": "停止记录器.cmd",
+      "sha256": "05ebc59f8463ce94b2285a67c4823e7cb7169cf045770bf4f078a1bf5b5fece3"
+    },
+    {
+      "path": "启动记录器.cmd",
+      "sha256": "3a64603dc749a5f6309541bce25801d3e27a846ba676990a574998283d93df01"
+    }
+  ]
+}

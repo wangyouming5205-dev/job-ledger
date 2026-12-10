@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "投递记录器",
+  "version": "0.2.0",
+  "description": "自动记录本人在 BOSS 网页上成功且匹配岗位的沟通，信息不足时再核对。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA19n4mJ56iiPe3ze4eVY/50FS/Ar4jftgrLU+lnY3warDtv4ENP+8WmABpNZfxaL8jKG6X7PHus+1OfKNLU+y3GbcG8OOxEz/6t1BmOH4hdBq0QdJPRc9tkFXWHIeIw07wFOamSHOvDfFU4WV4qogwL9t/narYJ/WuuiHLmJU9WWtSvB8PU0ionLReJa8y2teMrRZr5BgOr7RkbsZwiSVGTbAoAQEpyEnax/+Dj0Ug3eJ2H57iMQtUBo1kK9k2eRBgM17OMEAspYESiHKPhmGxPP0R1XrN5CS7fXeAM+TPaXbc4uVHecNa6dh7S3M5xzYbb2ShjHqsSRCFWvG9hf4RQIDAQAB",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:4317/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "投递记录器"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhipin.com/*"
+      ],
+      "js": [
+        "observer.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.zhipin.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ]
+}
